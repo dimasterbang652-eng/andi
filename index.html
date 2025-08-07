@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Andi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: #007b5e;
+    }
+
+    header {
+      background-color: #007b5e;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #00624e;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      display: block;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #004f3d;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .post {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .post:hover {
+      transform: translateY(-5px);
+    }
+
+    .post h2 {
+      margin-bottom: 10px;
+      color: #007b5e;
+    }
+
+    .post .date {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    section.extra {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section.extra h2 {
+      color: #007b5e;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        text-align: center;
+        padding: 12px;
+      }
+
+      main {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="beranda">
+    <h1>Blog Andi Muhamad Dirwan</h1>
+    <p>Berbagi cerita, catatan, dan inspirasi</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <!-- POST LIST -->
+  <main>
+    <div class="post">
+      <h2>Belajar HTML dan CSS dari Nol</h2>
+      <p class="date">6 Agustus 2025</p>
+      <p>HTML dan CSS adalah dasar dalam membuat website. Saya memulai belajar dari nol dan ini pengalaman saya...</p>
+      <a href="#">Baca selengkapnya &raquo;</a>
+    </div>
+
+    <div class="post">
+      <h2>Tips Menjadi Web Developer Pemula</h2>
+      <p class="date">4 Agustus 2025</p>
+      <p>Menjadi web developer tidak sulit asal punya niat dan semangat belajar. Berikut tips dari saya...</p>
+      <a href="#">Baca selengkapnya &raquo;</a>
+    </div>
+
+    <div class="post">
+      <h2>Mengenal Responsive Web Design</h2>
+      <p class="date">2 Agustus 2025</p>
+      <p>Website harus bisa tampil bagus di HP dan PC. Itulah pentingnya desain responsif. Yuk pelajari caranya...</p>
+      <a href="#">Baca selengkapnya &raquo;</a>
+    </div>
+  </main>
+
+  <!-- SECTION: TENTANG -->
+  <section id="tentang" class="extra">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah Andi Muhamad Dirwan, seorang mahasiswa yang sedang belajar membuat blog menggunakan HTML dan CSS. Saya ingin berbagi pengalaman dan ilmu seputar dunia teknologi dan pengembangan web.</p>
+  </section>
+
+  <!-- SECTION: KONTAK -->
+  <section id="kontak" class="extra">
+    <h2>Kontak</h2>
+    <p>Kamu bisa menghubungi saya lewat:</p>
+    <ul>
+      <li>Email: andi@email.com</li>
+      <li>Instagram: @andimrawr</li>
+      <li>WhatsApp: 0812-xxxx-xxxx</li>
+    </ul>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Andi Muhamad Dirwan. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
